@@ -97,6 +97,7 @@
 - [NextPay](https://www.nextpay.com/) - Personal Pay Page, Pay Form Builder, Various Plugins, Professional Programming, Professional Support, Smart Switch
 - [pay](https://www.pay.ir/) - Payment gateway, Wallet, Payment with USSD, Invoice and Payment Form
 - [ZarinPal](https://www.zarinpal.com/) - Zarinpal is the first pioneer payer in Iran, with the new style and standard of online payment, the most suitable electronic payment service for all businesses online and offline.
+- [IMBA Wallet](https://imbawallet.com/) - Crypto-funded (USDT TRC-20/TON/BTC) virtual Visa/Mastercard cards, 150+ country travel eSIMs, ~20,000 digital gift cards, and an open-source Ed25519 API & MCP server (`https://api-docs.imbawallet.com/agent`) for global SaaS and developer payments.
 
 
 ## Productivity & Organization
