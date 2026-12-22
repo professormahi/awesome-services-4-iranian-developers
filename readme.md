@@ -12,12 +12,14 @@ Availability notes distinguish hosted signup, payment, and self-hosting. If an e
     - [Desktop Apps](#desktop-apps)
     - [Web Apps](#web-apps)
   - [AI Providers](#ai-providers)
+  - [Local Model Runtimes](#local-model-runtimes)
 - [Chat and Support](#chat-and-support)
 - [Cloud PaaS, IaaS](#cloud-paas-iaas)
 - [Customer Relationship Management (CRM)](#customer-relationship-management-crm)
 - [Content Delivery Networks (CDNs)](#content-delivery-networks-cdns)
 - [Dashboards](#dashboards)
 - [Development Tools](#development-tools)
+  - [Backend Platforms](#backend-platforms)
   - [IDE Plugins and Extensions](#ide-plugins-and-extensions)
     - [LLM Plugins](#llm-plugins)
 - [Freelancing Sites](#freelancing-sites)
@@ -62,6 +64,14 @@ Cloud model signup and billing depend on the provider. A locally installed app c
 - [ArvanCloud](https://www.arvancloud.ir/fa/products/aiaas) - Hosted AI service with [model APIs](https://www.arvancloud.ir/fa/products/aiaas/api) for OpenAI and Gemini. See the [AI service pricing page](https://www.arvancloud.ir/fa/pricing/aiaas).
 - [AvalAI](https://docs.avalai.ir/) - Multi-provider model gateway with an OpenAI-compatible API and a browser-based chat app. See the [API billing guide](https://docs.avalai.ir/fa/product-guides/developer/billing) for credit and invoicing details.
 - [GapGPT](https://gapgpt.app/) - Persian-language chat, image generation, and voice with a separate [developer API portal](https://gapgpt.app/login?api=true). The provider documents mobile-number signup and [chat subscriptions priced in tomans](https://gapgpt.app/pricing).
+- [Liara AI API](https://liara.ir/products/ai/) - Hosted API for models including GPT, Claude, Gemini, and DeepSeek. Liara publishes pricing in tomans.
+
+### Local Model Runtimes
+
+- [llama.cpp](https://github.com/ggml-org/llama.cpp) - C/C++ inference engine for running GGUF models on CPUs and GPUs, with a command-line interface and an OpenAI-compatible API server.
+- [Ollama](https://ollama.com/) - Runs language models on your machine and exposes a local API for editors and chat clients. Local models don't require a hosted model account.
+- [Strata](https://github.com/Niko1221/Strata) - Local inference engine with desktop and terminal apps and OpenAI- and Anthropic-compatible APIs. No account required.
+- [vLLM](https://docs.vllm.ai/en/stable/) - High-throughput inference engine for self-hosting language and multimodal models, with continuous batching and an OpenAI-compatible API server.
 
 ## Chat and Support
 
@@ -95,11 +105,17 @@ Cloud model signup and billing depend on the provider. A locally installed app c
 ## Dashboards
 
 - [Apache Superset](https://superset.apache.org/) - A modern data exploration and visualization platform (also known as a BI dashboard).
+- [Appsmith](https://www.appsmith.com/) - Self-hostable low-code builder for internal tools and admin panels that connect to databases and APIs.
+- [Metabase](https://www.metabase.com/) - Business intelligence tool for querying databases with SQL or a visual editor and building dashboards. [Self-host with Docker or a JAR](https://www.metabase.com/docs/latest/installation-and-operation/installing-metabase#self-hosting-metabase).
 - [Portainer](https://portainer.io/) - Portainer a powerful, open-source management toolset that allows you to easily build, manage and maintain Docker environments
 - [ThingsBoard](https://thingsboard.io/) - ThingsBoard IoT Platform; Device management, data collection, processing and visualization for your IoT solution.
+- [Umami](https://umami.is/) - Self-hostable website analytics with traffic reports, event tracking, and funnels.
 - [Webmin](http://www.webmin.com/) - Webmin is a web-based interface for system administration for Unix. Using any modern web browser, you can setup user accounts, Apache, DNS, file sharing and much more.
 
 ## Development Tools
+#### Backend Platforms
+- [Appwrite](https://appwrite.io/) - [Self-hostable](https://appwrite.io/docs/advanced/self-hosting) backend platform with authentication, databases, file storage, and server-side functions.
+
 #### Code Review
 - [Gerrit](https://www.gerritcodereview.com/) - Open source git code review tool originating out of Google.
 - [SonarQube](https://www.sonarqube.org/) - Your teammate for Code Quality and Security, SonarQube empowers all developers to write cleaner and safer code. 
@@ -128,7 +144,9 @@ Cloud model signup and billing depend on the provider. A locally installed app c
 
 ## Monitoring Tools
 - [Hamravesh Monitoring](https://docs.hamravesh.com/monitoring/introduction/) - Monitoring and log collection for cloud workloads. Hamravesh also offers [managed Sentry](https://hamravesh.com/sentry) for application error tracking.
+- [OpenObserve](https://openobserve.ai/) - Self-hostable observability platform for collecting and querying logs, metrics, and traces.
 - [Sentry](https://sentry.io/) - Sentry’s real-time error tracking gives you insight into production deployments and information to reproduce and fix crashes.
+- [Uptime Kuma](https://github.com/louislam/uptime-kuma) - Self-hosted uptime monitoring with alerts and status pages.
 
 ## Outgoing Email Services
 
@@ -154,6 +172,7 @@ Cloud model signup and billing depend on the provider. A locally installed app c
 #### Documents and Office Suites
 
 - [Craft](https://www.craft.do/) - Workspace for notes, documents, and tasks with sharing and collaboration features.
+- [DocuSeal](https://www.docuseal.com/) - Self-hostable electronic signature platform for preparing PDFs and sending signature requests.
 - [WPS Office](https://www.wps.com/) - Office suite for documents, spreadsheets, presentations, and PDFs, with [desktop and mobile downloads](https://www.wps.com/download/).
 
 #### Meeting Platform
@@ -165,6 +184,7 @@ Cloud model signup and billing depend on the provider. A locally installed app c
 - [ZEEG](https://zeeg.me/) - Schedule meetings and meetups without any hassle! Zeeg connects with your calendars and shows your availability to your audience based on your preferences, consolidated on one page. No more last minute and conflicting meetings.
 
 #### Project and Source Code Management
+- [Forgejo](https://forgejo.org/) - Self-hosted Git forge with pull requests, issue tracking, and Actions-based CI.
 - [Azure DevOps Server](https://azure.microsoft.com/en-gb/services/devops/server/) - Azure DevOps Server is a Microsoft product that provides version control, reporting, requirements management, project management, automated builds, lab management, testing and release management capabilities. It covers the entire application lifecycle, and enables DevOps capabilities.
 - [GitHub](https://github.com/) - Git repository hosting, code review, and CI/CD. **GitHub.com signup from Iran supported** under [GitHub's trade-controls policy](https://docs.github.com/en/site-policy/other-site-policies/github-and-trade-controls#githubcom); third-party processors may block payments from Iran. GitHub Copilot and GitHub Enterprise Server have separate restrictions.
 - [GitLab](https://about.gitlab.com/) - Git repository hosting, issue tracking, and CI/CD. **[Self-hosted](https://docs.gitlab.com/install/)** option available.
@@ -206,6 +226,7 @@ Cloud model signup and billing depend on the provider. A locally installed app c
 
 ## Web Hosting
 
+- [Coolify](https://coolify.io/) - Self-hosted deployment platform for running apps, databases, and Docker services on your own servers.
 - [Hostinja](https://hostinja.com/) - Hosting and VPS especially supports Python.
 - [IranServer](https://www.iranserver.com/) - Host, VPS, MailServer, MailServer, DNS, ... .
 - [Parspack](https://parspack.com/) - Host, VPS, MailServers, DNS, ... .
