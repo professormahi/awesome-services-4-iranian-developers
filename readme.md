@@ -181,6 +181,7 @@ Cloud model signup and billing depend on the provider. A locally installed app c
 - [FAX.IR](https://www.fax.ir/) - Fax as a service; Send and receive faxes.
 - [Hamkaran](https://hamkaran.cloud/) - Cloud telephony. IVR, call queue, call scenario and recording of conversations and reports, etc.
 - [Hesabit](https://www.hesabit.com/) - Creating a Receipt, sending to customer, getting paid.
+- [n8n](https://n8n.io/) - Workflow automation platform with a visual editor for connecting apps and APIs. A **[self-hosted](https://docs.n8n.io/hosting/)** option is available.
 
 ## Landing Pages
 - [Landik](https://landik.ir/) - In Landik clicks become customers.
@@ -188,6 +189,7 @@ Cloud model signup and billing depend on the provider. A locally installed app c
 
 ## Form Builders
 - [DigiForm](https://digiform.ir/) - Easily build standard forms and share to others.
+- [Formlander](https://formlander.com/) - Open-source, [self-hosted](https://formlander.com/docs/deployment/) backend for HTML forms on static sites. Stores submissions in SQLite and supports email forwarding, webhooks, and CSV export.
 - [Porsline](https://porsline.ir/) - Speed up your business using conversational forms and powerful analysis.
 
 ## SMS and Messaging
