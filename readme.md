@@ -2,21 +2,31 @@
 
 > A curated list of services and tools for Iranian developers.
 
-Availability notes distinguish hosted signup, payment, and self-hosting. **Signup from Iran unverified** means the list has no confirmation for the hosted service. If an entry has no availability note, don't assume users in Iran can sign up or pay.
+Availability notes distinguish hosted signup, payment, and self-hosting. If an entry has no availability note, don't assume users in Iran can sign up or pay.
 
 ## Contents
 
+- [AI Tools](#ai-tools)
+  - [AI Coding Harnesses](#ai-coding-harnesses)
+  - [AI Clients](#ai-clients)
+    - [Desktop Apps](#desktop-apps)
+    - [Web Apps](#web-apps)
+  - [AI Providers](#ai-providers)
 - [Chat and Support](#chat-and-support)
 - [Cloud PaaS, IaaS](#cloud-paas-iaas)
 - [Customer Relationship Management (CRM)](#customer-relationship-management-crm)
 - [Content Delivery Networks (CDNs)](#content-delivery-networks-cdns)
 - [Dashboards](#dashboards)
 - [Development Tools](#development-tools)
+  - [IDE Plugins and Extensions](#ide-plugins-and-extensions)
+    - [LLM Plugins](#llm-plugins)
 - [Freelancing Sites](#freelancing-sites)
 - [Monitoring Tools](#monitoring-tools)
 - [Outgoing Email Services](#outgoing-email-services)
 - [Payment Gateways](#payment-gateways)
 - [Productivity & Organization](#productivity--organization)
+  - [Boards](#boards)
+  - [Documents and Office Suites](#documents-and-office-suites)
 - [Tools for Small businesses and startups](#tools-for-small-businesses-and-startups)
 - [Landing Pages](#landing-pages)
 - [Form Builders](#form-builders)
@@ -25,6 +35,33 @@ Availability notes distinguish hosted signup, payment, and self-hosting. **Signu
 - [Web Hosting](#web-hosting)
 - [WordPress Themes and Plugins](#wordpress-themes-and-plugins)
 
+## AI Tools
+
+Cloud model signup and billing depend on the provider. A locally installed app can still require a hosted model account or API key.
+
+### AI Coding Harnesses
+
+- [Aider](https://aider.chat/) - Terminal-based AI pair programmer that edits code in Git repositories and supports [local models through Ollama](https://aider.chat/docs/llms/ollama.html).
+- [Cline](https://github.com/cline/cline) - Coding agent for VS Code and the terminal that supports cloud models and local runtimes such as Ollama and LM Studio.
+- [OpenCode](https://opencode.ai/docs/) - Coding agent with terminal, desktop, and web interfaces that supports cloud providers and [local models through Ollama](https://opencode.ai/docs/providers/#ollama).
+
+### AI Clients
+
+#### Desktop Apps
+
+- [Jan](https://jan.ai/) - Desktop chat client that runs [local models offline without an API key](https://docs.jan.ai/desktop/quickstart#local-or-cloud) and can also connect to cloud providers.
+- [Nod](https://github.com/n8n-io/nod) - Desktop personal agent from n8n for everyday web and app tasks, with approval prompts before it acts on your behalf. **Research preview.** Runs on your machine and requires a supported AI account or API key.
+
+#### Web Apps
+
+- [LibreChat](https://www.librechat.ai/docs) - [Self-hosted](https://www.librechat.ai/docs/quick_start) web chat client that supports multiple model providers and local endpoints such as Ollama.
+- [Open WebUI](https://docs.openwebui.com/) - Self-hosted web chat client that connects to local Ollama models and OpenAI-compatible APIs. Its [license](https://github.com/open-webui/open-webui/blob/main/LICENSE) restricts changes to branding in some deployments.
+
+### AI Providers
+
+- [ArvanCloud](https://www.arvancloud.ir/fa/products/aiaas) - Hosted AI service with [model APIs](https://www.arvancloud.ir/fa/products/aiaas/api) for OpenAI and Gemini. See the [AI service pricing page](https://www.arvancloud.ir/fa/pricing/aiaas).
+- [AvalAI](https://docs.avalai.ir/) - Multi-provider model gateway with an OpenAI-compatible API and a browser-based chat app. See the [API billing guide](https://docs.avalai.ir/fa/product-guides/developer/billing) for credit and invoicing details.
+- [GapGPT](https://gapgpt.app/) - Persian-language chat, image generation, and voice with a separate [developer API portal](https://gapgpt.app/login?api=true). The provider documents mobile-number signup and [chat subscriptions priced in tomans](https://gapgpt.app/pricing).
 
 ## Chat and Support
 
@@ -70,7 +107,13 @@ Availability notes distinguish hosted signup, payment, and self-hosting. **Signu
 #### IDE Plugins and Extensions
 
 ##### Code Completion
-- [Tabnine](https://www.tabnine.com/) - AI coding assistant. **Signup from Iran unverified.**
+- [Tabnine](https://www.tabnine.com/) - AI coding assistant.
+
+##### LLM Plugins
+
+- [Continue](https://docs.continue.dev/ide-extensions/install) - VS Code and JetBrains extensions for chat, autocomplete, and inline edits, with support for hosted models and [local models through Ollama](https://docs.continue.dev/customize/model-providers/top-level/ollama).
+- [JetBrains AI Assistant](https://www.jetbrains.com/help/ai-assistant/use-custom-models.html) - Coding assistant for JetBrains IDEs that supports OpenAI-compatible endpoints and local models through Ollama or LM Studio.
+- [twinny](https://github.com/twinnydotdev/twinny) - Open-source VS Code extension for chat, code completion, and inline edits using local or hosted models.
 
 ##### Grammar and spell Checkers
 - [Code Spell Checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker) - A VSCode basic spell checker that works well with camelCase code.
@@ -103,8 +146,14 @@ Availability notes distinguish hosted signup, payment, and self-hosting. **Signu
 ## Productivity & Organization
 
 #### Boards
+- [Mizito](https://mizito.ir/) - Persian-language project management tool with Scrum and Kanban boards, task tracking, Gantt charts, and project calendars.
 - [Taskulu](https://taskulu.com/fa/) - Iranian alternative for Trello.
 - [Trello](https://trello.com/) - Trello’s boards, lists, and cards enable you to organize and prioritize your projects in a fun, flexible and rewarding way.
+
+#### Documents and Office Suites
+
+- [Craft](https://www.craft.do/) - Workspace for notes, documents, and tasks with sharing and collaboration features.
+- [WPS Office](https://www.wps.com/) - Office suite for documents, spreadsheets, presentations, and PDFs, with [desktop and mobile downloads](https://www.wps.com/download/).
 
 #### Meeting Platform
 - [Alocom](https://alocom.co/) - Virtual meetings and events system.
@@ -117,13 +166,13 @@ Availability notes distinguish hosted signup, payment, and self-hosting. **Signu
 #### Project and Source Code Management
 - [Azure DevOps Server](https://azure.microsoft.com/en-gb/services/devops/server/) - Azure DevOps Server is a Microsoft product that provides version control, reporting, requirements management, project management, automated builds, lab management, testing and release management capabilities. It covers the entire application lifecycle, and enables DevOps capabilities.
 - [GitHub](https://github.com/) - Git repository hosting, code review, and CI/CD. **GitHub.com signup from Iran supported** under [GitHub's trade-controls policy](https://docs.github.com/en/site-policy/other-site-policies/github-and-trade-controls#githubcom); third-party processors may block payments from Iran. GitHub Copilot and GitHub Enterprise Server have separate restrictions.
-- [GitLab](https://about.gitlab.com/) - Git repository hosting, issue tracking, and CI/CD. **[Self-hosted](https://docs.gitlab.com/install/)** option available. **GitLab.com signup from Iran unverified.**
+- [GitLab](https://about.gitlab.com/) - Git repository hosting, issue tracking, and CI/CD. **[Self-hosted](https://docs.gitlab.com/install/)** option available.
 
 #### Team Chatting
 - [Balonet](https://balonet.net/) - Communicate with your team and organization.
 - [Element (formerly Riot.im)](https://github.com/element-hq/element-web) - Matrix chat client for web and desktop. **[Self-hosted](https://github.com/element-hq/element-web/blob/develop/docs/install.md)** web client available; account signup depends on the Matrix server you choose.
-- [Rocket.Chat](https://rocket.chat/) - Team messaging and collaboration platform. **[Self-hosted](https://docs.rocket.chat/docs/deploy-rocket-chat)** option available. **Rocket.Chat Cloud signup from Iran unverified.**
-- [Slack](https://slack.com/) - Team messaging and collaboration platform. **Signup from Iran unverified.**
+- [Rocket.Chat](https://rocket.chat/) - Team messaging and collaboration platform. **[Self-hosted](https://docs.rocket.chat/docs/deploy-rocket-chat)** option available.
+- [Slack](https://slack.com/) - Team messaging and collaboration platform.
 
 ## Tools for Small businesses and startups
 - [Bizily (NivoPlus)](https://www.bizilyapp.com/) - A Business Finance Management application which try to make your financial flow easy and simple.
