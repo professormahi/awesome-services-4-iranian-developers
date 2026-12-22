@@ -8,9 +8,10 @@ project you agree to abide by its terms.
 
 Ensure your pull request adheres to the following guidelines:
 
-- Make sure you take care of this
-- And this as well
-- And don't forget to check this
+- Add the service under the most relevant category in [the README](readme.md), using `- [Service name](official URL) - One sentence describing what it does.`
+- When relevant, add a short note that identifies the specific hosted plan or self-hosted product. Link to official documentation for self-hosting, signup from Iran, or accepted Iranian payment methods. If there is no official source, describe what you checked firsthand and include the date and plan in the pull request.
+- Use **Signup from Iran unverified** when hosted signup matters but you can't confirm it. A reachable homepage doesn't confirm signup or payment; record those separately and only claim what the evidence supports.
+- For a renamed or discontinued service, update or remove the existing entry and link to the provider's announcement or other evidence in the pull request.
 
 Thank you for your suggestions!
 

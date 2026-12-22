@@ -1,14 +1,15 @@
-# Awesome Services 4 Iranian Developers [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
+# Awesome Services 4 Iranian Developers [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated list of SaaS, IaaS, and PaaS Services and Startups which help iranian developers have easier development
+> A curated list of services and tools for Iranian developers.
 
+Availability notes distinguish hosted signup, payment, and self-hosting. **Signup from Iran unverified** means the list has no confirmation for the hosted service. If an entry has no availability note, don't assume users in Iran can sign up or pay.
 
-## Contents [A to Z]
+## Contents
 
 - [Chat and Support](#chat-and-support)
 - [Cloud PaaS, IaaS](#cloud-paas-iaas)
-- [Content Delivery Networks (CDNs)](#content-delivery-networks-cdns)
 - [Customer Relationship Management (CRM)](#customer-relationship-management-crm)
+- [Content Delivery Networks (CDNs)](#content-delivery-networks-cdns)
 - [Dashboards](#dashboards)
 - [Development Tools](#development-tools)
 - [Freelancing Sites](#freelancing-sites)
@@ -69,8 +70,7 @@
 #### IDE Plugins and Extensions
 
 ##### Code Completion
-- [Kite](https://kite.com/) - Kite is a plugin for your IDE that uses machine learning to give you useful code completions for Python. It supports IDEs like Atom, PyCharm, Spyder, Sublime, VSCode, Vim, InteliJ, etc.
-- [Tabnine](https://www.tabnine.com/) - Tabnine is an AI code assistant that makes you a better developer.
+- [Tabnine](https://www.tabnine.com/) - AI coding assistant. **Signup from Iran unverified.**
 
 ##### Grammar and spell Checkers
 - [Code Spell Checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker) - A VSCode basic spell checker that works well with camelCase code.
@@ -78,7 +78,7 @@
 - [LanguageTool](https://languagetool.org/) - LanguageTool checks your writing in more than 20 languages with more than 25 [plugins](http://wiki.languagetool.org/software-that-supports-languagetool-as-a-plug-in-or-add-on) for different environments.
 
 
-## Freelancing sites
+## Freelancing Sites
 
 - [Parscoders](https://parscoders.com/) - For your project, hire a telework and freelance workforce.
 - [Ponisha](https://ponisha.ir/) - Find experts in Ponisha and start working with them with secure Ponisha payment.
@@ -114,15 +114,16 @@
 #### Meeting Scheduler
 - [ZEEG](https://zeeg.me/) - Schedule meetings and meetups without any hassle! Zeeg connects with your calendars and shows your availability to your audience based on your preferences, consolidated on one page. No more last minute and conflicting meetings.
 
-#### Project and SourceCode Management
+#### Project and Source Code Management
 - [Azure DevOps Server](https://azure.microsoft.com/en-gb/services/devops/server/) - Azure DevOps Server is a Microsoft product that provides version control, reporting, requirements management, project management, automated builds, lab management, testing and release management capabilities. It covers the entire application lifecycle, and enables DevOps capabilities.
-- [Gitlab](https://about.gitlab.com/) - GitLab is a web-based DevOps lifecycle tool that provides a Git-repository manager providing wiki, issue-tracking and CI/CD pipeline features, using an open-source license, developed by GitLab Inc.
+- [GitHub](https://github.com/) - Git repository hosting, code review, and CI/CD. **GitHub.com signup from Iran supported** under [GitHub's trade-controls policy](https://docs.github.com/en/site-policy/other-site-policies/github-and-trade-controls#githubcom); third-party processors may block payments from Iran. GitHub Copilot and GitHub Enterprise Server have separate restrictions.
+- [GitLab](https://about.gitlab.com/) - Git repository hosting, issue tracking, and CI/CD. **[Self-hosted](https://docs.gitlab.com/install/)** option available. **GitLab.com signup from Iran unverified.**
 
 #### Team Chatting
 - [Balonet](https://balonet.net/) - Communicate with your team and organization.
-- [RIOT.IM](https://about.riot.im/) - Communicate the way you want with Riot - a universal secure chat app entirely under your control.
-- [Rocket.Chat](https://rocket.chat/) - Control your communication, manage your data and have your own collaboration platform to improve team productivity. Rocket.Chat is scalable and open source, replace email and improve your digital workflow.
-- [Slack](https://slack.com/) - Whatever work means for you, Slack brings all the pieces and people you need together so you can actually get things done.
+- [Element (formerly Riot.im)](https://github.com/element-hq/element-web) - Matrix chat client for web and desktop. **[Self-hosted](https://github.com/element-hq/element-web/blob/develop/docs/install.md)** web client available; account signup depends on the Matrix server you choose.
+- [Rocket.Chat](https://rocket.chat/) - Team messaging and collaboration platform. **[Self-hosted](https://docs.rocket.chat/docs/deploy-rocket-chat)** option available. **Rocket.Chat Cloud signup from Iran unverified.**
+- [Slack](https://slack.com/) - Team messaging and collaboration platform. **Signup from Iran unverified.**
 
 ## Tools for Small businesses and startups
 - [Bizily (NivoPlus)](https://www.bizilyapp.com/) - A Business Finance Management application which try to make your financial flow easy and simple.
