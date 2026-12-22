@@ -72,8 +72,8 @@ Cloud model signup and billing depend on the provider. A locally installed app c
 
 - [Abrfa](https://abrfa.com/) - Reselling Digital Ocean droplets in Iran.
 - [ArvanCloud](https://www.arvancloud.com/en) - Get a Cloud Server in 30 Seconds
-- [Darkube](https://darkube.ir/) - Kubernetes based PaaS
 - [Fandogh PaaS](https://fandogh.cloud/) - PaaS based on containers with two free running containers.
+- [Hamravesh](https://hamravesh.com/) - Iranian cloud provider offering [Darkube](https://hamravesh.com/darkube), a Kubernetes-based PaaS for containerized apps, as well as [managed databases](https://hamravesh.com/managed-database), [dedicated managed Kubernetes](https://hamravesh.com/managed-kubernetes), and a [container registry](https://docs.hamravesh.com/container-registry/introduction/). See [pricing](https://hamravesh.com/pricing).
 - [Kubit](https://kubit.ir/) - Providing managed Kubernetes platform (KaaS) with an exhaustive toolset, we solve any DevOps needs at scale and take on your zero to one hundred software infrastructure to focus solely on developing your service.
 - [Liara](https://liara.ir) - Cloud platform for applications with Pay As You Go payment policy.
 - [MahtaOnline](https://www.mahtaonline.ir/) - VPS in France, US, Germany, and Netherlands.
@@ -127,6 +127,7 @@ Cloud model signup and billing depend on the provider. A locally installed app c
 - [Ponisha](https://ponisha.ir/) - Find experts in Ponisha and start working with them with secure Ponisha payment.
 
 ## Monitoring Tools
+- [Hamravesh Monitoring](https://docs.hamravesh.com/monitoring/introduction/) - Monitoring and log collection for cloud workloads. Hamravesh also offers [managed Sentry](https://hamravesh.com/sentry) for application error tracking.
 - [Sentry](https://sentry.io/) - Sentry’s real-time error tracking gives you insight into production deployments and information to reproduce and fix crashes.
 
 ## Outgoing Email Services
@@ -167,6 +168,7 @@ Cloud model signup and billing depend on the provider. A locally installed app c
 - [Azure DevOps Server](https://azure.microsoft.com/en-gb/services/devops/server/) - Azure DevOps Server is a Microsoft product that provides version control, reporting, requirements management, project management, automated builds, lab management, testing and release management capabilities. It covers the entire application lifecycle, and enables DevOps capabilities.
 - [GitHub](https://github.com/) - Git repository hosting, code review, and CI/CD. **GitHub.com signup from Iran supported** under [GitHub's trade-controls policy](https://docs.github.com/en/site-policy/other-site-policies/github-and-trade-controls#githubcom); third-party processors may block payments from Iran. GitHub Copilot and GitHub Enterprise Server have separate restrictions.
 - [GitLab](https://about.gitlab.com/) - Git repository hosting, issue tracking, and CI/CD. **[Self-hosted](https://docs.gitlab.com/install/)** option available.
+- [HamGit](https://hamgit.ir/) - Hamravesh’s managed GitLab service for private repositories and CI/CD, with [dedicated GitLab runners](https://hamravesh.com/gitlab-runner) available separately.
 
 #### Team Chatting
 - [Balonet](https://balonet.net/) - Communicate with your team and organization.
@@ -198,6 +200,7 @@ Cloud model signup and billing depend on the provider. A locally installed app c
 ## Storage Services
 
 - [Backtory](https://backtory.com/) - The infrastructure will make your infrastructure more quality, faster and more secure ; Services: Content Distribution Network (CDN), Storage and file management, Video services.
+- [Hamravesh Object Storage](https://hamravesh.com/object-storage) - Cloud object storage, with a separate [backup service](https://hamravesh.com/backup).
 
 ## Web Hosting
 
