@@ -173,6 +173,7 @@ Cloud model signup and billing depend on the provider. A locally installed app c
 
 - [Craft](https://www.craft.do/) - Workspace for notes, documents, and tasks with sharing and collaboration features.
 - [DocuSeal](https://www.docuseal.com/) - Self-hostable electronic signature platform for preparing PDFs and sending signature requests.
+- [Memento](https://memento-note.com/) - Note-taking app with a Persian right-to-left interface, search by meaning, flashcards, and web publishing. A source-available **[self-hosted](https://github.com/serameza/memento/blob/main/README.fa.md)** edition runs with Docker and has installation steps in Persian.
 - [WPS Office](https://www.wps.com/) - Office suite for documents, spreadsheets, presentations, and PDFs, with [desktop and mobile downloads](https://www.wps.com/download/).
 
 #### Meeting Platform
