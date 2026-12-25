@@ -4,48 +4,42 @@
 
 Availability notes distinguish hosted signup, payment, and self-hosting. If an entry has no availability note, don't assume users in Iran can sign up or pay.
 
-## Contents
+## Contents (A to Z)
 
 - [AI Tools](#ai-tools)
-  - [AI Coding Harnesses](#ai-coding-harnesses)
   - [AI Clients](#ai-clients)
     - [Desktop Apps](#desktop-apps)
     - [Web Apps](#web-apps)
+  - [AI Coding Harnesses](#ai-coding-harnesses)
   - [AI Providers](#ai-providers)
   - [Local Model Runtimes](#local-model-runtimes)
 - [Chat and Support](#chat-and-support)
 - [Cloud PaaS, IaaS](#cloud-paas-iaas)
-- [Customer Relationship Management (CRM)](#customer-relationship-management-crm)
 - [Content Delivery Networks (CDNs)](#content-delivery-networks-cdns)
+- [Customer Relationship Management (CRM)](#customer-relationship-management-crm)
 - [Dashboards](#dashboards)
 - [Development Tools](#development-tools)
   - [Backend Platforms](#backend-platforms)
   - [IDE Plugins and Extensions](#ide-plugins-and-extensions)
     - [LLM Plugins](#llm-plugins)
+- [Form Builders](#form-builders)
 - [Freelancing Sites](#freelancing-sites)
+- [Landing Pages](#landing-pages)
 - [Monitoring Tools](#monitoring-tools)
 - [Outgoing Email Services](#outgoing-email-services)
 - [Payment Gateways](#payment-gateways)
 - [Productivity & Organization](#productivity--organization)
   - [Boards](#boards)
   - [Documents and Office Suites](#documents-and-office-suites)
-- [Tools for Small businesses and startups](#tools-for-small-businesses-and-startups)
-- [Landing Pages](#landing-pages)
-- [Form Builders](#form-builders)
 - [SMS and Messaging](#sms-and-messaging)
 - [Storage Services](#storage-services)
+- [Tools for Small businesses and startups](#tools-for-small-businesses-and-startups)
 - [Web Hosting](#web-hosting)
 - [WordPress Themes and Plugins](#wordpress-themes-and-plugins)
 
 ## AI Tools
 
 Cloud model signup and billing depend on the provider. A locally installed app can still require a hosted model account or API key.
-
-### AI Coding Harnesses
-
-- [Aider](https://aider.chat/) - Terminal-based AI pair programmer that edits code in Git repositories and supports [local models through Ollama](https://aider.chat/docs/llms/ollama.html).
-- [Cline](https://github.com/cline/cline) - Coding agent for VS Code and the terminal that supports cloud models and local runtimes such as Ollama and LM Studio.
-- [OpenCode](https://opencode.ai/docs/) - Coding agent with terminal, desktop, and web interfaces that supports cloud providers and [local models through Ollama](https://opencode.ai/docs/providers/#ollama).
 
 ### AI Clients
 
@@ -58,6 +52,12 @@ Cloud model signup and billing depend on the provider. A locally installed app c
 
 - [LibreChat](https://www.librechat.ai/docs) - [Self-hosted](https://www.librechat.ai/docs/quick_start) web chat client that supports multiple model providers and local endpoints such as Ollama.
 - [Open WebUI](https://docs.openwebui.com/) - Self-hosted web chat client that connects to local Ollama models and OpenAI-compatible APIs. Its [license](https://github.com/open-webui/open-webui/blob/main/LICENSE) restricts changes to branding in some deployments.
+
+### AI Coding Harnesses
+
+- [Aider](https://aider.chat/) - Terminal-based AI pair programmer that edits code in Git repositories and supports [local models through Ollama](https://aider.chat/docs/llms/ollama.html).
+- [Cline](https://github.com/cline/cline) - Coding agent for VS Code and the terminal that supports cloud models and local runtimes such as Ollama and LM Studio.
+- [OpenCode](https://opencode.ai/docs/) - Coding agent with terminal, desktop, and web interfaces that supports cloud providers and [local models through Ollama](https://opencode.ai/docs/providers/#ollama).
 
 ### AI Providers
 
@@ -90,17 +90,15 @@ Cloud model signup and billing depend on the provider. A locally installed app c
 - [SainaCloud](http://www.sainacloud.ir/) - Iran/France Open-Stack based machines.
 - [XaaS](https://xaas.ir/) - XaaS service with Pay As You Go payment policy.
 
-## Customer Relationship Management (CRM)
-
-- [ParsVtiger](https://parsvt.com/) - The Farsi version of Vtiger CRM
-- [Vtiger](https://www.vtiger.com/) - Get the full picture with a unified CRM that breaks silos between Marketing, Sales & Support teams and offers a comprehensive view of your customer.
-
-
-
 ## Content Delivery Networks (CDNs)
 - [ArvanCloud](https://www.arvancloud.com/en) - Content Delivery Network Solutions, CDN, DDoS Protection, Video Platform.
 - [CDN.js](https://cdnjs.com/) - The best FOSS CDN for web related libraries to speed up your websites!
 - [Cloudflare](https://cloudflare.com/) - Cloudflare speeds up and protects millions of websites, APIs, SaaS services, and other properties connected to the Internet. Our Anycast technology enables our benefits to scale with every server we add to our growing footprint of data centers.
+
+## Customer Relationship Management (CRM)
+
+- [ParsVtiger](https://parsvt.com/) - The Farsi version of Vtiger CRM
+- [Vtiger](https://www.vtiger.com/) - Get the full picture with a unified CRM that breaks silos between Marketing, Sales & Support teams and offers a comprehensive view of your customer.
 
 ## Dashboards
 
@@ -125,22 +123,30 @@ Cloud model signup and billing depend on the provider. A locally installed app c
 ##### Code Completion
 - [Tabnine](https://www.tabnine.com/) - AI coding assistant.
 
+##### Grammar and spell Checkers
+- [Code Spell Checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker) - A VSCode basic spell checker that works well with camelCase code.
+- [Grazie](https://plugins.jetbrains.com/plugin/12175-grazie) - Provides intelligent spelling and grammar checks for text that you write in the JetBrains IDEs.
+- [LanguageTool](https://languagetool.org/) - LanguageTool checks your writing in more than 20 languages with more than 25 [plugins](http://wiki.languagetool.org/software-that-supports-languagetool-as-a-plug-in-or-add-on) for different environments.
+
 ##### LLM Plugins
 
 - [Continue](https://docs.continue.dev/ide-extensions/install) - VS Code and JetBrains extensions for chat, autocomplete, and inline edits, with support for hosted models and [local models through Ollama](https://docs.continue.dev/customize/model-providers/top-level/ollama).
 - [JetBrains AI Assistant](https://www.jetbrains.com/help/ai-assistant/use-custom-models.html) - Coding assistant for JetBrains IDEs that supports OpenAI-compatible endpoints and local models through Ollama or LM Studio.
 - [twinny](https://github.com/twinnydotdev/twinny) - Open-source VS Code extension for chat, code completion, and inline edits using local or hosted models.
 
-##### Grammar and spell Checkers
-- [Code Spell Checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker) - A VSCode basic spell checker that works well with camelCase code.
-- [Grazie](https://plugins.jetbrains.com/plugin/12175-grazie) - Provides intelligent spelling and grammar checks for text that you write in the JetBrains IDEs.
-- [LanguageTool](https://languagetool.org/) - LanguageTool checks your writing in more than 20 languages with more than 25 [plugins](http://wiki.languagetool.org/software-that-supports-languagetool-as-a-plug-in-or-add-on) for different environments.
-
+## Form Builders
+- [DigiForm](https://digiform.ir/) - Easily build standard forms and share to others.
+- [Formlander](https://formlander.com/) - Open-source, [self-hosted](https://formlander.com/docs/deployment/) backend for HTML forms on static sites. Stores submissions in SQLite and supports email forwarding, webhooks, and CSV export.
+- [Porsline](https://porsline.ir/) - Speed up your business using conversational forms and powerful analysis.
 
 ## Freelancing Sites
 
 - [Parscoders](https://parscoders.com/) - For your project, hire a telework and freelance workforce.
 - [Ponisha](https://ponisha.ir/) - Find experts in Ponisha and start working with them with secure Ponisha payment.
+
+## Landing Pages
+- [Landik](https://landik.ir/) - In Landik clicks become customers.
+- [Landin](https://landin.ir/) - Designing landing pages like professionals. Easy, no-code, and no waste of time.
 
 ## Monitoring Tools
 - [Hamravesh Monitoring](https://docs.hamravesh.com/monitoring/introduction/) - Monitoring and log collection for cloud workloads. Hamravesh also offers [managed Sentry](https://hamravesh.com/sentry) for application error tracking.
@@ -156,10 +162,10 @@ Cloud model signup and billing depend on the provider. A locally installed app c
 ## Payment Gateways
 
 - [Bahamta Web Pay](https://webpay.bahamta.com/) - Secure and easy to use payment gateway.
+- [IMBA Wallet](https://imbawallet.com/) - Crypto-funded (USDT TRC-20/TON/BTC) virtual Visa/Mastercard cards, 150+ country travel eSIMs, ~20,000 digital gift cards, and an open-source Ed25519 API & MCP server (`https://api-docs.imbawallet.com/agent`) for global SaaS and developer payments.
 - [NextPay](https://www.nextpay.com/) - Personal Pay Page, Pay Form Builder, Various Plugins, Professional Programming, Professional Support, Smart Switch
 - [pay](https://www.pay.ir/) - Payment gateway, Wallet, Payment with USSD, Invoice and Payment Form
 - [ZarinPal](https://www.zarinpal.com/) - Zarinpal is the first pioneer payer in Iran, with the new style and standard of online payment, the most suitable electronic payment service for all businesses online and offline.
-- [IMBA Wallet](https://imbawallet.com/) - Crypto-funded (USDT TRC-20/TON/BTC) virtual Visa/Mastercard cards, 150+ country travel eSIMs, ~20,000 digital gift cards, and an open-source Ed25519 API & MCP server (`https://api-docs.imbawallet.com/agent`) for global SaaS and developer payments.
 
 
 ## Productivity & Organization
@@ -185,8 +191,8 @@ Cloud model signup and billing depend on the provider. A locally installed app c
 - [ZEEG](https://zeeg.me/) - Schedule meetings and meetups without any hassle! Zeeg connects with your calendars and shows your availability to your audience based on your preferences, consolidated on one page. No more last minute and conflicting meetings.
 
 #### Project and Source Code Management
-- [Forgejo](https://forgejo.org/) - Self-hosted Git forge with pull requests, issue tracking, and Actions-based CI.
 - [Azure DevOps Server](https://azure.microsoft.com/en-gb/services/devops/server/) - Azure DevOps Server is a Microsoft product that provides version control, reporting, requirements management, project management, automated builds, lab management, testing and release management capabilities. It covers the entire application lifecycle, and enables DevOps capabilities.
+- [Forgejo](https://forgejo.org/) - Self-hosted Git forge with pull requests, issue tracking, and Actions-based CI.
 - [GitHub](https://github.com/) - Git repository hosting, code review, and CI/CD. **GitHub.com signup from Iran supported** under [GitHub's trade-controls policy](https://docs.github.com/en/site-policy/other-site-policies/github-and-trade-controls#githubcom); third-party processors may block payments from Iran. GitHub Copilot and GitHub Enterprise Server have separate restrictions.
 - [GitLab](https://about.gitlab.com/) - Git repository hosting, issue tracking, and CI/CD. **[Self-hosted](https://docs.gitlab.com/install/)** option available.
 - [HamGit](https://hamgit.ir/) - Hamravesh’s managed GitLab service for private repositories and CI/CD, with [dedicated GitLab runners](https://hamravesh.com/gitlab-runner) available separately.
@@ -197,34 +203,25 @@ Cloud model signup and billing depend on the provider. A locally installed app c
 - [Rocket.Chat](https://rocket.chat/) - Team messaging and collaboration platform. **[Self-hosted](https://docs.rocket.chat/docs/deploy-rocket-chat)** option available.
 - [Slack](https://slack.com/) - Team messaging and collaboration platform.
 
+## SMS and Messaging
+
+- [Faraz SMS](https://farazsms.com) - Iranian SMS & OTP webservice platform with instant pattern OTP API, REST `Api-Key` auth, and official SDKs.
+- [Ghasedak](http://sms.ghasedak-ict.com/) - Send and receive SMSs in bulk, location based, Job based, ... using APIs.
+- [Kavenegar](http://kavenegar.com/) - Send and receive SMSs.
+- [Rahyab](http://sms.rahyab.ir/) - The main operator for 1000XXXX SMS numbers.
+- [SMS.ir](https://www.sms.ir/) - The sms.ir system offers you the popular RESTful service and various plugins.
+
+## Storage Services
+
+- [Backtory](https://backtory.com/) - The infrastructure will make your infrastructure more quality, faster and more secure ; Services: Content Distribution Network (CDN), Storage and file management, Video services.
+- [Hamravesh Object Storage](https://hamravesh.com/object-storage) - Cloud object storage, with a separate [backup service](https://hamravesh.com/backup).
+
 ## Tools for Small businesses and startups
 - [Bizily (NivoPlus)](https://www.bizilyapp.com/) - A Business Finance Management application which try to make your financial flow easy and simple.
 - [FAX.IR](https://www.fax.ir/) - Fax as a service; Send and receive faxes.
 - [Hamkaran](https://hamkaran.cloud/) - Cloud telephony. IVR, call queue, call scenario and recording of conversations and reports, etc.
 - [Hesabit](https://www.hesabit.com/) - Creating a Receipt, sending to customer, getting paid.
 - [n8n](https://n8n.io/) - Workflow automation platform with a visual editor for connecting apps and APIs. A **[self-hosted](https://docs.n8n.io/hosting/)** option is available.
-
-## Landing Pages
-- [Landik](https://landik.ir/) - In Landik clicks become customers.
-- [Landin](https://landin.ir/) - Designing landing pages like professionals. Easy, no-code, and no waste of time.
-
-## Form Builders
-- [DigiForm](https://digiform.ir/) - Easily build standard forms and share to others.
-- [Formlander](https://formlander.com/) - Open-source, [self-hosted](https://formlander.com/docs/deployment/) backend for HTML forms on static sites. Stores submissions in SQLite and supports email forwarding, webhooks, and CSV export.
-- [Porsline](https://porsline.ir/) - Speed up your business using conversational forms and powerful analysis.
-
-## SMS and Messaging
-
-- [Faraz SMS](https://farazsms.com) - Iranian SMS & OTP webservice platform with instant pattern OTP API, REST `Api-Key` auth, and official SDKs.
-- [Rahyab](http://sms.rahyab.ir/) - The main operator for 1000XXXX SMS numbers.
-- [SMS.ir](https://www.sms.ir/) - The sms.ir system offers you the popular RESTful service and various plugins.
-- [Ghasedak](http://sms.ghasedak-ict.com/) - Send and receive SMSs in bulk, location based, Job based, ... using APIs.
-- [Kavenegar](http://kavenegar.com/) - Send and receive SMSs.
-
-## Storage Services
-
-- [Backtory](https://backtory.com/) - The infrastructure will make your infrastructure more quality, faster and more secure ; Services: Content Distribution Network (CDN), Storage and file management, Video services.
-- [Hamravesh Object Storage](https://hamravesh.com/object-storage) - Cloud object storage, with a separate [backup service](https://hamravesh.com/backup).
 
 ## Web Hosting
 
@@ -240,8 +237,8 @@ Cloud model signup and billing depend on the provider. A locally installed app c
 
 # Similar Awesome lists
 
-- [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev)
 - [GetStream/awesome-saas-services](https://github.com/GetStream/awesome-saas-services)
+- [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev)
 
 # Contribute
 
