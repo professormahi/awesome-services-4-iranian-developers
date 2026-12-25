@@ -214,6 +214,7 @@ Cloud model signup and billing depend on the provider. A locally installed app c
 
 ## SMS and Messaging
 
+- [Faraz SMS](https://farazsms.com) - Iranian SMS & OTP webservice platform with instant pattern OTP API, REST `Api-Key` auth, and official SDKs.
 - [Rahyab](http://sms.rahyab.ir/) - The main operator for 1000XXXX SMS numbers.
 - [SMS.ir](https://www.sms.ir/) - The sms.ir system offers you the popular RESTful service and various plugins.
 - [Ghasedak](http://sms.ghasedak-ict.com/) - Send and receive SMSs in bulk, location based, Job based, ... using APIs.
