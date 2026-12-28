@@ -104,6 +104,7 @@ Cloud model signup and billing depend on the provider. A locally installed app c
 
 - [Apache Superset](https://superset.apache.org/) - A modern data exploration and visualization platform (also known as a BI dashboard).
 - [Appsmith](https://www.appsmith.com/) - Self-hostable low-code builder for internal tools and admin panels that connect to databases and APIs.
+- [LumexBI](https://lumexbi.ir/) - Business-intelligence dashboards for sales, inventory, finance, cheques and customers built on Sepidar ERP data, with a Persian question assistant (LUME) in the Professional and Enterprise licences.
 - [Metabase](https://www.metabase.com/) - Business intelligence tool for querying databases with SQL or a visual editor and building dashboards. [Self-host with Docker or a JAR](https://www.metabase.com/docs/latest/installation-and-operation/installing-metabase#self-hosting-metabase).
 - [Portainer](https://portainer.io/) - Portainer a powerful, open-source management toolset that allows you to easily build, manage and maintain Docker environments
 - [ThingsBoard](https://thingsboard.io/) - ThingsBoard IoT Platform; Device management, data collection, processing and visualization for your IoT solution.
@@ -150,6 +151,7 @@ Cloud model signup and billing depend on the provider. A locally installed app c
 
 ## Monitoring Tools
 - [Hamravesh Monitoring](https://docs.hamravesh.com/monitoring/introduction/) - Monitoring and log collection for cloud workloads. Hamravesh also offers [managed Sentry](https://hamravesh.com/sentry) for application error tracking.
+- [LumexNet](https://lumexnet.ir/) - Self-hosted monitoring for MikroTik, Cisco, Ubiquiti, UniFi and SNMP devices, with daily configuration backup and config audit for all but SNMP devices, running on Windows or Docker so device data and passwords stay on your own machine.
 - [OpenObserve](https://openobserve.ai/) - Self-hostable observability platform for collecting and querying logs, metrics, and traces.
 - [Sentry](https://sentry.io/) - Sentry’s real-time error tracking gives you insight into production deployments and information to reproduce and fix crashes.
 - [Uptime Kuma](https://github.com/louislam/uptime-kuma) - Self-hosted uptime monitoring with alerts and status pages.
@@ -221,6 +223,9 @@ Cloud model signup and billing depend on the provider. A locally installed app c
 - [FAX.IR](https://www.fax.ir/) - Fax as a service; Send and receive faxes.
 - [Hamkaran](https://hamkaran.cloud/) - Cloud telephony. IVR, call queue, call scenario and recording of conversations and reports, etc.
 - [Hesabit](https://www.hesabit.com/) - Creating a Receipt, sending to customer, getting paid.
+- [Lumex](https://lumexinv.ir/) - Persian online accounting software for contractors, with sales and purchase invoices, pro-formas kept up to date with live market prices, inventory and customer ledgers in toman.
+- [Lumex Commerce](https://lucom.ir/) - Self-hosted Persian online store builder with 15 storefront designs, instant delivery of digital files and licence keys, and Iranian bank and credit gateways.
+- [Lumex Integrator](https://lumexin.ir/) - Sends prices and stock, read-only, from Holoo, Sepidar or Asan accounting to WooCommerce or Lumex Commerce online stores.
 - [n8n](https://n8n.io/) - Workflow automation platform with a visual editor for connecting apps and APIs. A **[self-hosted](https://docs.n8n.io/hosting/)** option is available.
 
 ## Web Hosting
