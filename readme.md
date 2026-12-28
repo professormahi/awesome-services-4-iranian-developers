@@ -61,6 +61,7 @@ Cloud model signup and billing depend on the provider. A locally installed app c
 
 ### AI Providers
 
+- [9RouterX](https://github.com/yanstd888/9routerx) - Self-hosted LLM gateway in one Go binary (MIT) that routes Claude Code, Codex, Cursor, and Cline across 416 provider entries with 248 cataloged free models, auto-failover, and per-key budgets. Availability: self-hosting only, no hosted signup or payment to the gateway itself; upstream providers keep their own access rules.
 - [ArvanCloud](https://www.arvancloud.ir/fa/products/aiaas) - Hosted AI service with [model APIs](https://www.arvancloud.ir/fa/products/aiaas/api) for OpenAI and Gemini. See the [AI service pricing page](https://www.arvancloud.ir/fa/pricing/aiaas).
 - [AvalAI](https://docs.avalai.ir/) - Multi-provider model gateway with an OpenAI-compatible API and a browser-based chat app. See the [API billing guide](https://docs.avalai.ir/fa/product-guides/developer/billing) for credit and invoicing details.
 - [GapGPT](https://gapgpt.app/) - Persian-language chat, image generation, and voice with a separate [developer API portal](https://gapgpt.app/login?api=true). The provider documents mobile-number signup and [chat subscriptions priced in tomans](https://gapgpt.app/pricing).
