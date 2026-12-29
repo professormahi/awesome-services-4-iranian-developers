@@ -117,6 +117,7 @@ Cloud model signup and billing depend on the provider. A locally installed app c
 
 #### Code Review
 - [Gerrit](https://www.gerritcodereview.com/) - Open source git code review tool originating out of Google.
+- [PR-Agent](https://docs.pr-agent.ai/) - Open-source tool that uses an LLM to review pull requests and suggest changes. Run it as a [GitHub Action or self-hosted GitHub App](https://docs.pr-agent.ai/installation/github/) with a supported [OpenAI-compatible endpoint](https://docs.pr-agent.ai/usage-guide/changing_a_model/).
 - [SonarQube](https://www.sonarqube.org/) - Your teammate for Code Quality and Security, SonarQube empowers all developers to write cleaner and safer code. 
 
 #### IDE Plugins and Extensions
