@@ -1,0 +1,74 @@
+name: PR-Agent review
+
+on:
+  pull_request_target:
+    types: [opened, reopened, ready_for_review]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  review:
+    if: github.event.sender.type != 'Bot' && !github.event.pull_request.draft
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OPENAI__API_BASE: ${{ vars.PR_AGENT_API_BASE }}
+      CONFIG__MODEL: openai/${{ vars.PR_AGENT_MODEL }}
+      CONFIG__FALLBACK_MODELS: '[]'
+      CONFIG__CUSTOM_MODEL_MAX_TOKENS: ${{ vars.PR_AGENT_MODEL_MAX_TOKENS || '-1' }}
+    steps:
+      - name: Check provider configuration
+        run: |
+          if [[ "$OPENAI__API_BASE" != https://?* || "$CONFIG__MODEL" == openai/ ]]; then
+            echo '::error::Set PR_AGENT_API_BASE to the provider HTTPS API base and PR_AGENT_MODEL to its model ID in Actions variables.'
+            exit 1
+          fi
+      # Use the GitHub API so this privileged workflow never checks out PR code.
+      - name: Review pull request
+        id: pr_agent
+        # PR-Agent v0.51.0 (GitHub Action image)
+        uses: docker://pragent/pr-agent@sha256:94c7134dc1d6addde4e3d62738d6076996e3cf0ef561fc5e15eb72d46667e2dd
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OPENAI_KEY: ${{ secrets.PR_AGENT_API_KEY }}
+          GITHUB_ACTION_CONFIG__AUTO_REVIEW: 'true'
+          GITHUB_ACTION_CONFIG__AUTO_DESCRIBE: 'false'
+          GITHUB_ACTION_CONFIG__AUTO_IMPROVE: 'false'
+          GITHUB_ACTION_CONFIG__ENABLE_OUTPUT: 'true'
+      - name: Notify maintainer or request changes
+        if: steps.pr_agent.outputs.review != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          PR_HEAD: ${{ github.event.pull_request.head.sha }}
+          REVIEW: ${{ steps.pr_agent.outputs.review }}
+        run: |
+          endpoint="repos/$GITHUB_REPOSITORY/pulls/$PR_NUMBER"
+          current_head=$(gh api "$endpoint" --jq '.head.sha')
+          if [[ "$current_head" != "$PR_HEAD" ]]; then
+            exit 0
+          fi
+
+          # Use the model output as data; publish only fixed review messages.
+          outcome=$(jq -r '
+            if (.key_issues_to_review | type) != "array"
+               or (.security_concerns | type) != "string"
+               or (.security_concerns | length) == 0 then "skip"
+            elif (.key_issues_to_review | length) > 0 or .security_concerns != "No"
+            then "changes"
+            else "clean"
+            end
+          ' <<< "$REVIEW")
+
+          case "$outcome" in
+            changes)
+              gh api "$endpoint/reviews" -f commit_id="$PR_HEAD" -f event=REQUEST_CHANGES \
+                -f body='Please address the findings in the PR-Agent review.'
+              ;;
+            clean)
+              gh api "$endpoint/reviews" -f commit_id="$PR_HEAD" -f event=COMMENT \
+                -f body='@professormahi PR-Agent found no issues in the reviewed changes. Ready for your review.'
+              ;;
+          esac

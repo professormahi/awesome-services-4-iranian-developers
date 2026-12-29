@@ -1,0 +1,32 @@
+[pr_reviewer]
+require_tests_review = false
+require_security_review = true
+num_max_findings = 3
+extra_instructions = """
+Review changes to the curated list in readme.md against contributing.md.
+Only report issues introduced by the PR, and prioritize misleading claims,
+duplicate entries, and clear problems with placement over wording preferences.
+Only include actionable findings that the author should fix before merge.
+Leave the findings list empty when there are no such issues.
+
+- Place each service under the most specific existing category that fits its
+  primary purpose. If it is clearly misplaced, name the better heading. Avoid
+  duplicate listings of the same offering, but allow distinct products from
+  the same provider in different categories when each fits its section.
+- Keep entries in case-insensitive A–Z order by their displayed service name
+  within their own section. When an entry is out of order, name the neighboring
+  entry it should go before or after if the available context establishes that.
+- For new or renamed categories, check that the heading fits the existing
+  hierarchy and that the Contents (A to Z) link, anchor, and order match the
+  body where applicable. Don't flag unrelated problems with existing headings.
+- Use the format `- [Service name](official URL) - One sentence describing what
+  it does.` Keep the description factual and include a short availability note
+  when relevant. Distinguish hosted signup from Iran, accepted payment methods,
+  and self-hosting; a reachable homepage does not establish any of them.
+- Look for official documentation supporting availability claims and identifying
+  the relevant plan or edition. If no official source is available, look for a
+  dated firsthand account in the PR that names the plan and explains what was
+  checked. For a rename or discontinuation, look for evidence supporting the
+  change. Don't claim to have verified an external link or availability claim
+  unless the available evidence supports it.
+"""
