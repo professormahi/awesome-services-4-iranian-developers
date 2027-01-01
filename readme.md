@@ -64,6 +64,7 @@ Cloud model signup and billing depend on the provider. A locally installed app c
 - [ArvanCloud](https://www.arvancloud.ir/fa/products/aiaas) - Hosted AI service with [model APIs](https://www.arvancloud.ir/fa/products/aiaas/api) for OpenAI and Gemini. See the [AI service pricing page](https://www.arvancloud.ir/fa/pricing/aiaas).
 - [AvalAI](https://docs.avalai.ir/) - Multi-provider model gateway with an OpenAI-compatible API and a browser-based chat app. See the [API billing guide](https://docs.avalai.ir/fa/product-guides/developer/billing) for credit and invoicing details.
 - [GapGPT](https://gapgpt.app/) - Persian-language chat, image generation, and voice with a separate [developer API portal](https://gapgpt.app/login?api=true). The provider documents mobile-number signup and [chat subscriptions priced in tomans](https://gapgpt.app/pricing).
+- [IranRouter](https://iranrouter.com/en) - Multi-provider model gateway with OpenAI- and Anthropic-compatible APIs and a browser-based chat app. See the [rial payment guide](https://iranrouter.com/en/ai/rial-payment) for billing from Iran.
 - [Liara AI API](https://liara.ir/products/ai/) - Hosted API for models including GPT, Claude, Gemini, and DeepSeek. Liara publishes pricing in tomans.
 
 ### Local Model Runtimes
